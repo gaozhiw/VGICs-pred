@@ -299,7 +299,8 @@ The authors should add the verified archive DOI after creating the corresponding
 
 If you use VGICs-pred, please cite the associated study:
 
-> *VGICs-pred: a homology-controlled protein language model method for voltage-gated ion channel annotation and exploratory sequence-feature analysis*. **Bioinformatics** (accepted, 2026). **https://doi.org/10.1093/bioinformatics/btag869**
+Zhiwei Gao, Yifei Zhang, Yuhua Jiao, Yutao Tian, VGICs-pred: a homology-controlled protein language model method for voltage-gated ion channel annotation and exploratory sequence-feature analysis, Bioinformatics, 2026;, btag869, https://doi.org/10.1093/bioinformatics/btag869
+
 Also cite the upstream protein language models and other third-party methods as appropriate for the analysis performed. -->
 
 ## License
